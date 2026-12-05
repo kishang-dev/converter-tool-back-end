@@ -94,6 +94,7 @@ const conversionRoutes = require("./routes/conversionRoutes");
 const chartRoutes = require("./routes/chartRoutes");
 const developerToolsRoutes = require("./routes/developerToolsRoutes");
 const blogRoutes = require("./routes/blogRoutes");
+const utilityToolsRoutes = require("./routes/utilityToolsRoutes");
 
 // Mount Routes
 app.use("/api/files", fileRoutes);
@@ -110,6 +111,7 @@ app.use("/api/charts", chartRoutes);
 app.use("/api/support", require("./routes/supportRoutes"));
 app.use("/api/devtools", developerToolsRoutes);
 app.use("/api/blogs", blogRoutes);
+app.use("/api/utils", utilityToolsRoutes);
 
 // Health Check Route
 app.get("/health", (req, res) => {
